@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Grow.Calc.Tests/Grow.Calc.Tests.csproj" />
+  <Project Path="Grow.Calc/Grow.Calc.Core.csproj" />
+</Solution>
